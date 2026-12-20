@@ -1,0 +1,6 @@
+# Archivos de pruebas que no se publican
+img/perfil.jpg
+img/perfil-original.png
+*.zip
+Thumbs.db
+.DS_Store

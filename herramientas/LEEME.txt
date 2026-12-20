@@ -1,0 +1,26 @@
+HERRAMIENTAS - Presentacion Gines Saval Garcia
+================================================
+
+ver_web_local.bat
+  Arranca un servidor local en el puerto 8020 y abre la web en el navegador
+  (http://localhost:8020). Usa el puerto 8020 para no chocar con las otras
+  webs (8000 y 8010). Requiere Python.
+
+subir_a_github.bat
+  Guarda todos los cambios y los sube al repositorio de GitHub
+  (gsg-sagar/presentacion_ginessavalgarcia). Requiere Git instalado y la
+  sesion de GitHub iniciada en el ordenador.
+  La primera vez conecta la carpeta con GitHub automaticamente (te puede
+  pedir iniciar sesion y tu nombre y correo). No borra nada del servidor
+  sin que lo veas: sube solo lo que haya cambiado respecto a GitHub.
+
+ESTRUCTURA DEL PROYECTO
+  index.html       Pagina principal
+  css/styles.css   Estilos
+  js/main.js       Cambio de idioma ES/EN y animaciones
+  img/             Foto de perfil y logos
+  herramientas/    Estos scripts
+
+COMO EDITAR TEXTOS
+  Los textos en castellano estan en index.html y los de ingles en js/main.js
+  (bloque "en"). Si cambias uno, cambia tambien el otro.
